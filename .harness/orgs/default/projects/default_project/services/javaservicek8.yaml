@@ -1,0 +1,9 @@
+service:
+  name: javaservicek8
+  identifier: javaservicek8
+  serviceDefinition:
+    type: Kubernetes
+    spec: {}
+  gitOpsEnabled: false
+  orgIdentifier: default
+  projectIdentifier: default_project
