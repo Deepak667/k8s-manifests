@@ -3,24 +3,7 @@ service:
   identifier: javaservicek8
   serviceDefinition:
     type: Kubernetes
-    spec:
-      manifests:
-        - manifest:
-            identifier: k8smanifests
-            type: K8sManifest
-            spec:
-              store:
-                type: Github
-                spec:
-                  connectorRef: k8repositorylatest1
-                  gitFetchType: Branch
-                  paths:
-                    - deployment.yaml
-                    - service.yaml
-                  branch: main
-              skipResourceVersioning: false
-              enableDeclarativeRollback: false
-              optionalValuesYaml: false
+    spec: {}
   gitOpsEnabled: false
   orgIdentifier: default
   projectIdentifier: default_project
